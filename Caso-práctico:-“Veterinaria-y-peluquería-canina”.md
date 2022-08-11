@@ -1,0 +1,4 @@
+1- si, consideramos que se ha cometido un delito ya que se han publicado datos personales sin consentimiento.
+2- Se vulnera la ley de protección de datos personales (ley 25326)
+3- La denuncia se realizaría en la oficina especializada en ciberdelitos del ministerio público fiscal.
+4- Los responsable de la publicación de esos datos fueron tanto el dueño de la veterinaria, como el programador. El dueño de la veterinaria porque si solo quería poner fotos en la página web, podría haber entregado dichas fotos al programador y nada más, no todos los datos, y por su lado el programador por no haber hecho lo que le pidieron que fue solo poner fotos y no todos los datos.
