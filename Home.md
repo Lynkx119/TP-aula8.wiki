@@ -1,0 +1,2 @@
+Welcome to the TP-aula8 wiki!
+La comunicación en nuestro equipo fue el pilar más importante del desarrollo que tuvimos para llevar a cabo todas las actividades realizadas hasta hoy, nos hemos acoplado muy bien como grupo, volveríamos a tomar las mismas acciones para futuras actividades.
